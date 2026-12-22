@@ -1,0 +1,15 @@
+# print("10 + 2 =",10 + 2)
+# print("10 - 2 =",10 - 2)
+# print("10 * 2 =",10 * 2)
+# print("10 / 2 =",10 / 2)
+# print("10 // 3 =",10 // 3)
+# print("10 % 3 =",10 % 3)
+# print("10 ** 3 =",10 ** 3)
+
+# x = float(input("请输入x的值："))
+# y = float(input("请输入y的值："))
+# print("x + y =",x + y)
+# print("x - y =",x - y)
+
+n = int(input('请输入一个整数'))
+print(f'{n}在10-20之间',n >=10 and n <=20)

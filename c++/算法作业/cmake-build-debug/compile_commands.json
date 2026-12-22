@@ -1,0 +1,26 @@
+[
+{
+  "directory": "C:/Users/Sleep/Documents/代码/c++/算法作业/cmake-build-debug",
+  "command": "\"C:\\PROGRA~1\\JetBrains\\CLion 2026.1.2\\bin\\mingw\\bin\\gcc.exe\" -g -std=gnu2x -fdiagnostics-color=always -o CMakeFiles\\First_Divide_and_Conquer_Approach.dir\\First_Divide_and_Conquer_Approach.c.obj -c \"C:\\Users\\Sleep\\Documents\\代码\\c++\\算法作业\\First_Divide and Conquer Approach.c\"",
+  "file": "C:/Users/Sleep/Documents/代码/c++/算法作业/First_Divide and Conquer Approach.c",
+  "output": "C:/Users/Sleep/Documents/代码/c++/算法作业/cmake-build-debug/CMakeFiles/First_Divide_and_Conquer_Approach.dir/First_Divide_and_Conquer_Approach.c.obj"
+},
+{
+  "directory": "C:/Users/Sleep/Documents/代码/c++/算法作业/cmake-build-debug",
+  "command": "\"C:\\PROGRA~1\\JetBrains\\CLion 2026.1.2\\bin\\mingw\\bin\\g++.exe\" -g -std=gnu++11 -fdiagnostics-color=always -o CMakeFiles\\Second_Huiwen.dir\\Second_Huiwen.cpp.obj -c C:\\Users\\Sleep\\Documents\\代码\\c++\\算法作业\\Second_Huiwen.cpp",
+  "file": "C:/Users/Sleep/Documents/代码/c++/算法作业/Second_Huiwen.cpp",
+  "output": "C:/Users/Sleep/Documents/代码/c++/算法作业/cmake-build-debug/CMakeFiles/Second_Huiwen.dir/Second_Huiwen.cpp.obj"
+},
+{
+  "directory": "C:/Users/Sleep/Documents/代码/c++/算法作业/cmake-build-debug",
+  "command": "\"C:\\PROGRA~1\\JetBrains\\CLion 2026.1.2\\bin\\mingw\\bin\\g++.exe\" -g -std=gnu++11 -fdiagnostics-color=always -o CMakeFiles\\Third_Hufuman.dir\\Third_Hufuman.cpp.obj -c C:\\Users\\Sleep\\Documents\\代码\\c++\\算法作业\\Third_Hufuman.cpp",
+  "file": "C:/Users/Sleep/Documents/代码/c++/算法作业/Third_Hufuman.cpp",
+  "output": "C:/Users/Sleep/Documents/代码/c++/算法作业/cmake-build-debug/CMakeFiles/Third_Hufuman.dir/Third_Hufuman.cpp.obj"
+},
+{
+  "directory": "C:/Users/Sleep/Documents/代码/c++/算法作业/cmake-build-debug",
+  "command": "\"C:\\PROGRA~1\\JetBrains\\CLion 2026.1.2\\bin\\mingw\\bin\\gcc.exe\" -g -std=gnu2x -fdiagnostics-color=always -o CMakeFiles\\main.dir\\main.c.obj -c C:\\Users\\Sleep\\Documents\\代码\\c++\\算法作业\\main.c",
+  "file": "C:/Users/Sleep/Documents/代码/c++/算法作业/main.c",
+  "output": "C:/Users/Sleep/Documents/代码/c++/算法作业/cmake-build-debug/CMakeFiles/main.dir/main.c.obj"
+}
+]

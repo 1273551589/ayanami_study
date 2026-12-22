@@ -1,0 +1,8 @@
+"C:\Program Files\JetBrains\CLion 2026.1.2\bin\cmake\win\x64\bin\cmake.exe" -DCMAKE_BUILD_TYPE=Debug "-DCMAKE_MAKE_PROGRAM=C:/Program Files/JetBrains/CLion 2026.1.2/bin/ninja/win/x64/ninja.exe" -G Ninja -S C:\Users\Sleep\Documents\代码\c++\算法作业 -B C:\Users\Sleep\Documents\代码\c++\算法作业\cmake-build-debug
+-- Building C:/Users/Sleep/Documents/代码/c++/算法作业/First_Divide and Conquer Approach.c -> runtime/First_Divide_and_Conquer_Approach
+-- Building C:/Users/Sleep/Documents/代码/c++/算法作业/Second_Huiwen.cpp -> runtime/Second_Huiwen
+-- Building C:/Users/Sleep/Documents/代码/c++/算法作业/Third_Hufuman.cpp -> runtime/Third_Hufuman
+-- Building C:/Users/Sleep/Documents/代码/c++/算法作业/main.c -> runtime/main
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: C:/Users/Sleep/Documents/代码/c++/算法作业/cmake-build-debug
