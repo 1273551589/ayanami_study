@@ -35,5 +35,15 @@ func main() {
 	
 	fmt.Println("h = ",h)
 	
+	//定义多个变量
+	var xx,yy int = 100,200
+	fmt.Println("xx = ",xx,"yy = ",yy)
+	var ab,cd = 12,"sad"
+	fmt.Println("ab = ",ab,"cd = ",cd)
 	
+	var (
+		sin int = 100
+		jj bool = true
+	)
+	fmt.Println("sin = ",sin,"\n","jj = ",jj)
 }
